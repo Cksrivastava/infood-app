@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terms Checkbox</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#2f80d8;
+    }
+
+    .box{
+      width:700px;
+      background:#f2f2f2;
+      padding:50px;
+      border-radius:18px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .check-area{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:14px;
+      margin-bottom:35px;
+      font-size:20px;
+      color:#000;
+    }
+
+    .check-area input{
+      width:30px;
+      height:30px;
+      cursor:pointer;
+    }
+
+    .check-area a{
+      color:#4a56d4;
+    }
+
+    button{
+      width:100%;
+      padding:24px;
+      border:none;
+      background:#000;
+      color:#fff;
+      font-size:22px;
+      letter-spacing:2px;
+      cursor:not-allowed;
+      opacity:0.5;
+      transition:0.3s;
+    }
+
+    button.active{
+      cursor:pointer;
+      opacity:1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+
+    <div class="check-area">
+      <input type="checkbox" id="terms">
+      
+      <label for="terms">
+        I accept the 
+        <a href="#">terms and conditions</a>
+      </label>
+    </div>
+
+    <button id="btn" disabled>
+      Check out
+    </button>
+
+  </div>
+
+  <script>
+    const checkbox = document.getElementById("terms");
+    const button = document.getElementById("btn");
+
+    checkbox.addEventListener("change", () => {
+
+      if(checkbox.checked){
+        button.disabled = false;
+        button.classList.add("active");
+      } 
+      else{
+        button.disabled = true;
+        button.classList.remove("active");
+      }
+
+    });
+
+    button.addEventListener("click", () => {
+      if (!button.disabled) {
+        window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSf_62bEdRhYR2aOTj1vjqNdZp9L2lcWn_KxNzdXcw61G6b-lA/viewform";
+      }
+    });
+  </script>
+
+</body>
+</html>

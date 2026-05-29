@@ -1,0 +1,80 @@
+{
+  "navLogo": "http://localhost:3000/uploads/img-1780040827675-552475698.jpeg",
+  "categories": [
+    {
+      "name": "Biryani",
+      "image": "./879092970fe224f734b11609174f6b95.jpg"
+    },
+    {
+      "name": "pizza",
+      "image": "./pizza.jpg"
+    },
+    {
+      "name": "Burger",
+      "image": "./burger.jpg"
+    },
+    {
+      "name": "chinese",
+      "image": "./chinese.jpg"
+    },
+    {
+      "name": "Indian",
+      "image": "./indian.jpg"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Paradise Biryani",
+      "cuisine": "Biryani, North Indian",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=1200&auto=format&fit=crop",
+      "time": "25-35",
+      "rating": "4.3",
+      "offer": "20",
+      "price": "₹₹"
+    },
+    {
+      "name": "Pizza Corner",
+      "cuisine": "Pizza, Fast Food",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop",
+      "time": "20-30",
+      "rating": "4.2",
+      "offer": "15",
+      "price": "₹₹"
+    },
+    {
+      "name": "Burger Hub",
+      "cuisine": "Burger, Fast Food",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200&auto=format&fit=crop",
+      "time": "15-25",
+      "rating": "4.4",
+      "offer": "10",
+      "price": "₹"
+    },
+    {
+      "name": "Chinese Wok",
+      "cuisine": "Chinese, Asian",
+      "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?q=80&w=1200&auto=format&fit=crop",
+      "time": "20-30",
+      "rating": "4.1",
+      "offer": "20",
+      "price": "₹₹"
+    }
+  ],
+  "banners": [
+    {
+      "title": "Banner 1",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSf_62bEdRhYR2aOTj1vjqNdZp9L2lcWn_KxNzdXcw61G6b-lA/viewform",
+      "image": "./img1.jpeg"
+    },
+    {
+      "title": "Banner 2",
+      "image": "./img2.jpeg",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSf_62bEdRhYR2aOTj1vjqNdZp9L2lcWn_KxNzdXcw61G6b-lA/viewform"
+    },
+    {
+      "title": "Banner 3",
+      "image": "./img3.jpeg",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSf_62bEdRhYR2aOTj1vjqNdZp9L2lcWn_KxNzdXcw61G6b-lA/viewform"
+    }
+  ]
+}

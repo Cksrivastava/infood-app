@@ -1,0 +1,276 @@
+/* Custom Dashboard Theme for Infood Admin Panel */
+
+:root {
+  --primary-color: #0f7e27;
+  --primary-hover: #0b681e;
+  --secondary-color: #168a2f;
+  --dark-bg: #0d1f11;
+  --body-bg: #f8faf7;
+  --border-radius-lg: 16px;
+  --border-radius-md: 12px;
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--body-bg) !important;
+  color: #2b3a2e;
+  min-height: 100vh;
+}
+
+/* NAVBAR DESIGN */
+.bg-success-dark {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%) !important;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-logo-img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.tracking-tight {
+  letter-spacing: -0.03em;
+}
+
+.text-success-light {
+  color: #8be59b !important;
+}
+
+/* BUTTON ANIMATIONS & HOVERS */
+.hover-up {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.hover-up:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+.hover-scale {
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 20px rgba(15, 126, 39, 0.2) !important;
+}
+
+.hover-fade {
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.hover-fade:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* LOGIN ACCESS CARD */
+.login-card {
+  border: 1px solid rgba(0, 0, 0, 0.03) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(10px);
+}
+
+.login-icon-box {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.custom-input-group {
+  border: 2px solid #e1e9e2 !important;
+  transition: border-color 0.2s ease;
+}
+
+.custom-input-group:focus-within {
+  border-color: var(--primary-color) !important;
+}
+
+/* WELCOME BANNER CARD */
+.hero-welcome-card {
+  background: linear-gradient(135deg, #0d3815 0%, #155b23 100%);
+  border: none;
+  box-shadow: 0 10px 30px rgba(15, 126, 39, 0.15) !important;
+}
+
+/* STAT CARDS */
+.stat-card {
+  border: 1px solid rgba(0, 0, 0, 0.03) !important;
+  transition: transform 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CUSTOM MANAGED DATA TABLE */
+.custom-table {
+  margin-bottom: 0;
+}
+
+.custom-table thead th {
+  border-bottom: 2px solid #eaeeea;
+  padding: 14px 16px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.custom-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.custom-table tbody td {
+  padding: 16px;
+  border-bottom: 1px solid #f0f4f0;
+}
+
+.table-thumbnail {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table-banner-thumbnail {
+  width: 80px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* DASHBOARD LOGO PREVIEW */
+.logo-dashboard-preview {
+  object-fit: contain;
+  background-color: white;
+  padding: 6px;
+  border: 1px solid #eaeeea;
+}
+
+/* MODAL DESIGN */
+.modal-content {
+  border: none !important;
+  overflow: hidden;
+}
+
+.rounded-top-4 {
+  border-top-left-radius: 16px !important;
+  border-top-right-radius: 16px !important;
+}
+
+.modal-header.bg-success-dark {
+  border-bottom: none;
+}
+
+.border-dashed {
+  border: 2px dashed #c0d1c3 !important;
+  transition: background-color 0.2s ease;
+}
+
+.border-dashed:hover {
+  background-color: #f0f6f1 !important;
+}
+
+/* UTILITY */
+.uppercase {
+  text-transform: uppercase;
+}
+
+.font-weight-500 {
+  font-weight: 500;
+}
+
+.fw-extrabold {
+  font-weight: 800;
+}
+
+/* CUSTOM PILLS SWITCHER TAB STYLING */
+#adminDashboardTabs {
+  border-color: #eaeeea !important;
+}
+
+#adminDashboardTabs .nav-link {
+  background-color: transparent;
+  border: 1.5px solid transparent;
+  color: #556758;
+  transition: all 0.25s ease;
+}
+
+#adminDashboardTabs .nav-link:hover {
+  background-color: #f1f6f2;
+  color: #2b3a2e;
+}
+
+/* Categories Active Tab - Success Green */
+#adminDashboardTabs #categories-tab.active {
+  background: rgba(15, 126, 39, 0.08) !important;
+  border-color: rgba(15, 126, 39, 0.25) !important;
+  color: var(--primary-color) !important;
+  box-shadow: 0 4px 12px rgba(15, 126, 39, 0.06);
+}
+
+/* Restaurants Active Tab - Info Blue */
+#adminDashboardTabs #restaurants-tab.active {
+  background: rgba(13, 202, 240, 0.08) !important;
+  border-color: rgba(13, 202, 240, 0.25) !important;
+  color: #0b788e !important;
+  box-shadow: 0 4px 12px rgba(13, 202, 240, 0.06);
+}
+
+/* Banners Active Tab - Warning Gold */
+#adminDashboardTabs #banners-tab.active {
+  background: rgba(255, 193, 7, 0.08) !important;
+  border-color: rgba(255, 193, 7, 0.35) !important;
+  color: #a07202 !important;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.06);
+}
+
+.text-info-dark {
+  color: #0b788e !important;
+}
+
+.text-warning-dark {
+  color: #a07202 !important;
+}
+
+/* UNIFORM BUTTON SIZING FOR ACTION BUTTONS */
+.custom-table .btn {
+  min-width: 95px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Custom gap and shift between edit and delete buttons */
+.custom-table button[data-type^="edit"] {
+  margin-right: -1px !important;
+  /* Creates a clean gap between buttons */
+  transform: translateX(-2px);
+  /* Moves it 2px to the left/right relative shift */
+  margin-bottom: 10px;
+}
+
+/* STICKY SITE LOGO CONFIG (DESKTOP ONLY) */
+@media (min-width: 992px) {
+  .col-lg-4 {
+    position: sticky;
+    top: 120px !important; /* Pinned 120px from the top when scrolling */
+    height: fit-content !important; /* Prevents card from stretching */
+    z-index: 5;
+  }
+}
