@@ -2,15 +2,9 @@ services:
   - type: web
     name: infood-app
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm ci
     startCommand: npm start
     envVars:
       - key: NODE_ENV
         value: production
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: infood-data
-      mountPath: /var/data
-      sizeGB: 1
